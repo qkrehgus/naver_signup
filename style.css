@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #fff;
+}
+
+.join {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 34px;
+}
+
+h1 {
+  margin: 0;
+  color: #03c75a;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.form {
+  width: 420px;
+  max-width: 1280px;
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.real {
+  margin: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px;
+  color: #666;
+  font-size: 12px;
+}
+
+.real i,
+.agree b {
+  color: #03c75a;
+}
+
+.box {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.row {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.row:last-child {
+  border-bottom: 0;
+}
+
+i {
+  color: #aaa;
+  font-size: 17px;
+}
+
+.row > i:first-child {
+  width: 22px;
+  text-align: center;
+}
+
+input,
+button {
+  border: 0;
+  outline: 0;
+  background: none;
+  font: inherit;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  color: #222;
+  font-size: 15px;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+span,
+.side {
+  color: #999;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.select {
+  flex: 1;
+  padding: 0;
+  text-align: left;
+  color: #222;
+}
+
+.gender {
+  display: flex;
+  gap: 8px;
+  padding: 5px 8px;
+  border-top: 1px solid #eee;
+}
+
+.gender button {
+  flex: 1;
+  height: 50px;
+  color: #555;
+  font-size: 14px;
+}
+
+.gender .on {
+  color: #03c75a;
+  border: 1px solid #03c75a;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.solo .row {
+  border-bottom: 0;
+}
+
+.agree {
+  gap: 5px;
+  font-size: 14px;
+}
+
+.agree strong {
+  flex: 1;
+  font-size: 14px;
+}
+
+.submit {
+  height: 52px;
+  border-radius: 5px;
+  background: #03c75a;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
